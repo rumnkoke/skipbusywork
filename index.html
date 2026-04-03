@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skip Busywork — AI Help for Small Business &amp; Home</title>
+  <meta name="description" content="Skip Busywork helps small businesses and busy households save time with AI. No jargon, no fluff — just hands-on help that actually works.">
+  <meta name="keywords" content="AI consulting, small business AI, AI for home, AI setup, AI coaching, productivity, automation">
+  <meta property="og:title" content="Skip Busywork — AI Help for Small Business & Home">
+  <meta property="og:description" content="Hands-on AI help for small businesses and busy households. Save hours every week with a personalized game plan.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skipbusywork.com">
+  <meta property="og:image" content="https://skipbusywork.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://skipbusywork.com">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { font-family: 'DM Sans', system-ui, -apple-system, sans-serif; background: #faf8f5; color: #1a1a2e; line-height: 1.6; font-size: 16px; overflow-x: hidden; }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; line-height: 1.2; font-weight: 600; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .accent { color: #e8503a; }
+    .sage { color: #4a7c6f; }    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 16px 32px; background: #e8503a; color: #fff; font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 1rem; border: none; border-radius: 12px; cursor: pointer; transition: all 0.2s ease; text-decoration: none; }
+    .btn:hover { background: #d4442f; transform: translateY(-1px); box-shadow: 0 4px 16px rgba(232,80,58,0.3); }
+    .btn:active { transform: translateY(0); }
+    .btn-outline { background: transparent; color: #e8503a; border: 2px solid #e8503a; }
+    .btn-outline:hover { background: #e8503a; color: #fff; }
+    .section-label { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: #4a7c6f; margin-bottom: 12px; }
+    .section-title { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 16px; }
+    .section-subtitle { font-size: 1.1rem; color: #555; max-width: 600px; line-height: 1.7; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(250, 248, 245, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(26,26,46,0.06); transition: box-shadow 0.3s ease; }
+    nav.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .nav-logo { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.3rem; display: flex; align-items: center; gap: 8px; }
+    .nav-logo span { color: #e8503a; }
+    .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+    .nav-links a { font-size: 0.95rem; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: #e8503a; }
+    .nav-cta { padding: 10px 24px; background: #e8503a; color: #fff !important; border-radius: 10px; font-weight: 600; font-size: 0.9rem; transition: all 0.2s ease; }
+    .nav-cta:hover { background: #d4442f; transform: translateY(-1px); }
+    .mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+    .mobile-toggle svg { width: 28px; height: 28px; stroke: #1a1a2e; }
+    .hero { padding: 140px 0 80px; position: relative; }
+    .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(74,124,111,0.08); border-radius: 100px; font-size: 0.85rem; font-weight: 500; color: #4a7c6f; margin-bottom: 24px; }
+    .hero-badge::before { content: ''; width: 8px; height: 8px; background: #4a7c6f; border-radius: 50%; }
+    .hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin-bottom: 20px; letter-spacing: -0.02em; }
+    .hero p { font-size: 1.15rem; color: #555; line-height: 1.7; margin-bottom: 32px; max-width: 480px; }
+    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero-card { background: #fff; border-radius: 20px; padding: 36px; box-shadow: 0 4px 40px rgba(0,0,0,0.06); border: 1px solid rgba(26,26,46,0.05); }
+    .hero-card h3 { font-size: 1.1rem; margin-bottom: 24px; color: #4a7c6f; font-weight: 500; font-family: 'DM Sans', sans-serif; }    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .stat { text-align: center; }
+    .stat-number { font-family: 'Fraunces', serif; font-size: 2.4rem; font-weight: 700; color: #e8503a; line-height: 1; }
+    .stat-label { font-size: 0.85rem; color: #777; margin-top: 6px; }
+    .hero-card-footer { margin-top: 28px; padding-top: 20px; border-top: 1px solid #f0eeeb; text-align: center; }
+    .hero-card-footer p { font-size: 0.9rem; color: #999; margin: 0; }
+    .hero-card-footer strong { color: #1a1a2e; }
+    .services { padding: 100px 0; }
+    .services-header { text-align: center; margin-bottom: 60px; }
+    .services-header .section-subtitle { margin: 0 auto; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .service-card { background: #fff; border-radius: 20px; padding: 36px; border: 1px solid rgba(26,26,46,0.06); transition: all 0.3s ease; position: relative; overflow: hidden; }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 8px 40px rgba(0,0,0,0.08); }
+    .service-icon { width: 56px; height: 56px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 20px; }
+    .service-icon.biz { background: rgba(232,80,58,0.1); }
+    .service-icon.home { background: rgba(74,124,111,0.1); }
+    .service-icon.playbook { background: rgba(26,26,46,0.06); }
+    .service-card h3 { font-size: 1.25rem; margin-bottom: 12px; }
+    .service-card p { color: #666; font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; }
+    .service-tag { display: inline-block; padding: 6px 14px; border-radius: 100px; font-size: 0.8rem; font-weight: 500; }
+    .service-tag.biz { background: rgba(232,80,58,0.08); color: #e8503a; }
+    .service-tag.home { background: rgba(74,124,111,0.08); color: #4a7c6f; }
+    .service-tag.playbook { background: rgba(26,26,46,0.06); color: #1a1a2e; }
+    .how-it-works { padding: 100px 0; background: #fff; }
+    .how-header { text-align: center; margin-bottom: 60px; }
+    .how-header .section-subtitle { margin: 0 auto; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; position: relative; }
+    .steps::before { content: ''; position: absolute; top: 40px; left: 16%; right: 16%; height: 2px; background: linear-gradient(90deg, #e8503a, #4a7c6f); opacity: 0.2; }
+    .step { text-align: center; position: relative; }
+    .step-number { width: 72px; height: 72px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 700; margin-bottom: 24px; position: relative; z-index: 1; }    .step:nth-child(1) .step-number { background: rgba(232,80,58,0.1); color: #e8503a; }
+    .step:nth-child(2) .step-number { background: rgba(74,124,111,0.1); color: #4a7c6f; }
+    .step:nth-child(3) .step-number { background: rgba(26,26,46,0.06); color: #1a1a2e; }
+    .step h3 { font-size: 1.2rem; margin-bottom: 12px; }
+    .step p { color: #666; font-size: 0.95rem; line-height: 1.6; max-width: 280px; margin: 0 auto; }
+    .audience { padding: 100px 0; }
+    .audience-header { text-align: center; margin-bottom: 60px; }
+    .audience-header .section-subtitle { margin: 0 auto; }
+    .audience-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .audience-card { background: #fff; border-radius: 16px; padding: 28px; border: 1px solid rgba(26,26,46,0.06); text-align: center; transition: all 0.3s ease; }
+    .audience-card:hover { transform: translateY(-3px); box-shadow: 0 6px 30px rgba(0,0,0,0.06); }
+    .audience-emoji { font-size: 2.2rem; margin-bottom: 16px; display: block; }
+    .audience-card h4 { font-size: 1.05rem; margin-bottom: 8px; }
+    .audience-card p { font-size: 0.88rem; color: #777; line-height: 1.6; }
+    .cta-section { padding: 100px 0; }
+    .cta-box { background: linear-gradient(135deg, #1a1a2e 0%, #2d2d4e 100%); border-radius: 28px; padding: 72px 48px; text-align: center; position: relative; overflow: hidden; }
+    .cta-box::before { content: ''; position: absolute; top: -50%; right: -20%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(232,80,58,0.15), transparent 70%); border-radius: 50%; }
+    .cta-box::after { content: ''; position: absolute; bottom: -40%; left: -10%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(74,124,111,0.12), transparent 70%); border-radius: 50%; }
+    .cta-content { position: relative; z-index: 1; }
+    .cta-content h2 { color: #fff; font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 16px; }
+    .cta-content p { color: rgba(255,255,255,0.7); font-size: 1.1rem; margin-bottom: 36px; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .cta-content .btn { padding: 18px 40px; font-size: 1.05rem; }
+    footer { padding: 48px 0; border-top: 1px solid rgba(26,26,46,0.06); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    .footer-logo { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; gap: 6px; }
+    .footer-logo span { color: #e8503a; }
+    .footer-links { display: flex; gap: 24px; list-style: none; }
+    .footer-links a { font-size: 0.9rem; color: #777; transition: color 0.2s; }
+    .footer-links a:hover { color: #e8503a; }
+    .footer-copy { font-size: 0.85rem; color: #999; width: 100%; text-align: center; margin-top: 24px; }    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; } .hero { padding: 120px 0 60px; } .services-grid { grid-template-columns: 1fr; } .steps { grid-template-columns: 1fr; gap: 32px; } .steps::before { display: none; } .audience-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 768px) { .nav-links { display: none; } .nav-links.active { display: flex; flex-direction: column; position: absolute; top: 72px; left: 0; right: 0; background: rgba(250,248,245,0.98); backdrop-filter: blur(12px); padding: 24px; border-bottom: 1px solid rgba(26,26,46,0.06); gap: 16px; } .mobile-toggle { display: block; } .hero-buttons { flex-direction: column; } .hero-buttons .btn { justify-content: center; } .audience-grid { grid-template-columns: 1fr; } .cta-box { padding: 48px 24px; } .footer-inner { justify-content: center; text-align: center; } .footer-links { justify-content: center; } }
+    .fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up.delay-1 { transition-delay: 0.1s; }
+    .fade-up.delay-2 { transition-delay: 0.2s; }
+    .fade-up.delay-3 { transition-delay: 0.3s; }
+  </style>
+</head>
+<body>
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">⚡ Skip<span>Busywork</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#who-its-for">Who It's For</a></li>
+        <li><a href="#book" class="nav-cta">Book a Free Call</a></li>
+      </ul>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="fade-up">
+          <div class="hero-badge">Now taking clients</div>
+          <h1>Stop Googling.<br>Start <span class="accent">Using AI.</span></h1>
+          <p>We help small businesses and busy households actually use AI — not just hear about it. Hands-on setup, plain-English coaching, and custom playbooks that save you real hours every week.</p>          <div class="hero-buttons">
+            <a href="#book" class="btn">Book a Free Discovery Call →</a>
+            <a href="#services" class="btn btn-outline">See What We Do</a>
+          </div>
+        </div>
+        <div class="fade-up delay-2">
+          <div class="hero-card">
+            <h3>What clients are saving</h3>
+            <div class="stats-grid">
+              <div class="stat">
+                <div class="stat-number">8+</div>
+                <div class="stat-label">Hours saved per week</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">30</div>
+                <div class="stat-label">Min avg. setup call</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">$0</div>
+                <div class="stat-label">Discovery call cost</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Jargon-free zone</div>
+              </div>
+            </div>
+            <div class="hero-card-footer">
+              <p>Avg. results from our first <strong>20 clients</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header fade-up">
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">AI that works <span class="accent">for you</span></h2>
+        <p class="section-subtitle">We don't sell software. We sit down with you, figure out where you're wasting time, and set up AI tools that actually help — then make sure you know how to use them.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-up delay-1">
+          <div class="service-icon biz">💼</div>
+          <h3>Small Business AI</h3>
+          <p>Automate the stuff that eats your day — email, scheduling, invoicing, social media, customer follow-ups. We find the right tools and set them up so they just work.</p>
+          <span class="service-tag biz">Save 5–10 hrs/week</span>
+        </div>
+        <div class="service-card fade-up delay-2">
+          <div class="service-icon home">🏠</div>
+          <h3>Home &amp; Personal AI</h3>
+          <p>Meal planning, budgeting, homework help, travel research, smart home setup — AI can handle more of your household to-do list than you'd think. We'll show you how.</p>
+          <span class="service-tag home">Less stress, more time</span>
+        </div>
+        <div class="service-card fade-up delay-3">
+          <div class="service-icon playbook">📋</div>
+          <h3>Custom AI Playbooks</h3>
+          <p>A step-by-step guide built just for you. We map your workflows, identify where AI fits, and give you a playbook you can follow on your own — no ongoing subscription needed.</p>
+          <span class="service-tag playbook">Your AI roadmap</span>
+        </div>
+      </div>
+    </div>
+  </section>  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="how-header fade-up">
+        <div class="section-label">How It Works</div>
+        <h2 class="section-title">Three steps to <span class="sage">less busywork</span></h2>
+        <p class="section-subtitle">No contracts, no commitments. Start with a free call and go from there.</p>
+      </div>
+      <div class="steps">
+        <div class="step fade-up delay-1">
+          <div class="step-number">1</div>
+          <h3>Discovery Call</h3>
+          <p>We talk about what's eating your time. 15 minutes, no pressure, no sales pitch — just figuring out if AI can help.</p>
+        </div>
+        <div class="step fade-up delay-2">
+          <div class="step-number">2</div>
+          <h3>Your Game Plan</h3>
+          <p>We build a custom plan — which tools to use, how to set them up, and exactly how much time you'll save.</p>
+        </div>
+        <div class="step fade-up delay-3">
+          <div class="step-number">3</div>
+          <h3>Hands-On Setup</h3>
+          <p>We don't just tell you what to do — we do it with you. Screen share, click-by-click, until everything's running smooth.</p>
+        </div>
+      </div>
+    </div>
+  </section>  <section class="audience" id="who-its-for">
+    <div class="container">
+      <div class="audience-header fade-up">
+        <div class="section-label">Who It's For</div>
+        <h2 class="section-title">Built for people who <span class="accent">do the work</span></h2>
+        <p class="section-subtitle">You don't need to be "techy." You just need to be tired of doing things the hard way.</p>
+      </div>
+      <div class="audience-grid">
+        <div class="audience-card fade-up delay-1">
+          <span class="audience-emoji">🏪</span>
+          <h4>Small Business Owners</h4>
+          <p>Running everything yourself? Let AI handle the repetitive stuff so you can focus on growing.</p>
+        </div>
+        <div class="audience-card fade-up delay-1">
+          <span class="audience-emoji">🏡</span>
+          <h4>Busy Households</h4>
+          <p>Juggling family, work, and life? AI can take a surprising amount off your plate.</p>
+        </div>
+        <div class="audience-card fade-up delay-2">
+          <span class="audience-emoji">💡</span>
+          <h4>Side Hustlers &amp; Creators</h4>
+          <p>Making content, selling online, freelancing? Work smarter with AI in your corner.</p>
+        </div>
+        <div class="audience-card fade-up delay-2">
+          <span class="audience-emoji">👔</span>
+          <h4>Non-Technical Pros</h4>
+          <p>Realtors, consultants, coaches — anyone who knows AI could help but doesn't know where to start.</p>
+        </div>
+      </div>
+    </div>
+  </section>  <section class="cta-section" id="book">
+    <div class="container">
+      <div class="cta-box fade-up">
+        <div class="cta-content">
+          <h2>Ready to skip the busywork?</h2>
+          <p>Book a free 15-minute discovery call. No jargon, no pressure — just a quick chat about how AI can save you time.</p>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn">Book Your Free Call →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">⚡ Skip<span>Busywork</span></div>
+        <ul class="footer-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#book">Book a Call</a></li>
+          <li><a href="mailto:hello@skipbusywork.com">Contact</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2026 Skip Busywork. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const toggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('active')));
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 20); });
+    const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }); }, { threshold: 0.15 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
