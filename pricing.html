@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — Skip Busywork</title>
+  <meta name="description" content="Transparent pricing for AI consulting and setup. Hourly rates from $50/hr and fixed-fee packages starting at $249. No surprises.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#e8503a">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Pricing — Skip Busywork">
+  <meta property="og:description" content="Transparent pricing for AI consulting and setup. Hourly rates and fixed-fee packages — pick what works for you.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.skipbusywork.com/pricing">
+  <meta property="og:image" content="https://www.skipbusywork.com/og-image.png">
+  <meta property="og:site_name" content="Skip Busywork">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pricing — Skip Busywork">
+  <meta name="twitter:description" content="AI consulting pricing — hourly and fixed-fee packages for small businesses.">
+
+  <link rel="canonical" href="https://www.skipbusywork.com/pricing">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-56PN5WB0QK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-56PN5WB0QK');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <style>
+    /* ── Reset & Base ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+      background: #faf8f5;
+      color: #1a1a2e;
+      line-height: 1.6;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; line-height: 1.2; font-weight: 600; }
+
+    /* ── Utilities ── */
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .accent { color: #e8503a; }
+    .sage { color: #4a7c6f; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 16px 32px;
+      background: #e8503a; color: #fff;
+      font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 1rem;
+      border: none; border-radius: 12px; cursor: pointer;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+    .btn:hover { background: #d4442f; transform: translateY(-1px); box-shadow: 0 4px 16px rgba(232,80,58,0.3); }
+    .btn:active { transform: translateY(0); }
+    .btn-outline {
+      background: transparent; color: #e8503a;
+      border: 2px solid #e8503a;
+    }
+    .btn-outline:hover { background: #e8503a; color: #fff; }
+    .btn-sage { background: #4a7c6f; }
+    .btn-sage:hover { background: #3d6a5f; box-shadow: 0 4px 16px rgba(74,124,111,0.3); }
+    .section-label {
+      font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.8rem;
+      text-transform: uppercase; letter-spacing: 2px; color: #4a7c6f;
+      margin-bottom: 12px;
+    }
+    .section-title { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 16px; }
+    .section-subtitle { font-size: 1.1rem; color: #555; max-width: 600px; line-height: 1.7; }
+
+    /* ── Nav ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(26,26,46,0.06);
+      transition: box-shadow 0.3s ease;
+    }
+    nav.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 72px; max-width: 1120px; margin: 0 auto; padding: 0 24px;
+    }
+    .nav-logo {
+      font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.3rem;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .nav-logo span { color: #e8503a; }
+    .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+    .nav-links a { font-size: 0.95rem; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: #e8503a; }
+    .nav-links a.active-link { color: #e8503a; }
+    .nav-cta {
+      padding: 10px 24px; background: #e8503a; color: #fff !important;
+      border-radius: 10px; font-weight: 600; font-size: 0.9rem;
+      transition: all 0.2s ease;
+    }
+    .nav-cta:hover { background: #d4442f; transform: translateY(-1px); }
+    .mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+    .mobile-toggle svg { width: 28px; height: 28px; stroke: #1a1a2e; }
+
+    /* ── Page Header ── */
+    .page-header {
+      padding: 140px 0 60px;
+      text-align: center;
+    }
+    .page-header .section-subtitle { margin: 0 auto; }
+
+    /* ── Pricing Toggle ── */
+    .pricing-toggle {
+      display: flex; align-items: center; justify-content: center; gap: 16px;
+      margin: 40px 0 12px;
+      font-size: 0.95rem; font-weight: 500;
+    }
+    .pricing-toggle span { color: #777; transition: color 0.2s; }
+    .pricing-toggle span.active-toggle { color: #1a1a2e; font-weight: 600; }
+    .toggle-switch {
+      width: 52px; height: 28px; border-radius: 14px;
+      background: #e8503a; cursor: pointer;
+      position: relative; transition: background 0.3s;
+      border: none;
+    }
+    .toggle-switch::after {
+      content: ''; position: absolute; top: 3px; left: 3px;
+      width: 22px; height: 22px; border-radius: 50%;
+      background: #fff; transition: transform 0.3s;
+    }
+    .toggle-switch.toggled::after { transform: translateX(24px); }
+    .toggle-switch.toggled { background: #4a7c6f; }
+
+    /* ── Hourly Tiers ── */
+    .hourly-section { padding: 0 0 80px; }
+    .tiers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .tier-card {
+      background: #fff; border-radius: 20px; padding: 40px 32px;
+      border: 2px solid rgba(26,26,46,0.06);
+      transition: all 0.3s ease;
+      position: relative; overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .tier-card:hover { transform: translateY(-4px); box-shadow: 0 8px 40px rgba(0,0,0,0.08); }
+    .tier-card.featured {
+      border-color: #e8503a;
+      box-shadow: 0 4px 30px rgba(232,80,58,0.12);
+    }
+    .tier-badge {
+      position: absolute; top: 20px; right: 20px;
+      padding: 5px 14px; border-radius: 100px;
+      font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;
+      background: #e8503a; color: #fff;
+    }
+    .tier-icon {
+      width: 56px; height: 56px; border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; margin-bottom: 20px;
+    }
+    .tier-icon.basic { background: rgba(74,124,111,0.1); }
+    .tier-icon.mid { background: rgba(232,80,58,0.1); }
+    .tier-icon.complex { background: rgba(26,26,46,0.08); }
+    .tier-name {
+      font-family: 'DM Sans', sans-serif; font-weight: 600;
+      font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px;
+      color: #999; margin-bottom: 8px;
+    }
+    .tier-card h3 { font-size: 1.3rem; margin-bottom: 16px; }
+    .tier-price {
+      font-family: 'Fraunces', serif; font-size: 2.8rem; font-weight: 700;
+      color: #1a1a2e; line-height: 1; margin-bottom: 4px;
+    }
+    .tier-price-unit { font-size: 0.95rem; color: #999; margin-bottom: 24px; }
+    .tier-divider { width: 100%; height: 1px; background: rgba(26,26,46,0.06); margin: 0 0 24px; }
+    .tier-list { list-style: none; padding: 0; margin: 0 0 32px; flex: 1; }
+    .tier-list li {
+      padding: 8px 0;
+      display: flex; gap: 12px; align-items: flex-start;
+      font-size: 0.92rem; color: #555; line-height: 1.5;
+    }
+    .tier-list .check-icon {
+      flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.65rem; margin-top: 2px;
+    }
+    .basic .check-icon { background: rgba(74,124,111,0.1); color: #4a7c6f; }
+    .mid .check-icon { background: rgba(232,80,58,0.1); color: #e8503a; }
+    .complex .check-icon { background: rgba(26,26,46,0.08); color: #1a1a2e; }
+    .tier-card .btn { width: 100%; justify-content: center; }
+
+    /* ── Packages Section ── */
+    .packages-section { padding: 80px 0; background: #fff; }
+    .packages-header { text-align: center; margin-bottom: 60px; }
+    .packages-header .section-subtitle { margin: 0 auto; }
+    .packages-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+    .package-card {
+      background: #faf8f5; border-radius: 20px; padding: 36px;
+      border: 1px solid rgba(26,26,46,0.06);
+      transition: all 0.3s ease;
+      display: flex; flex-direction: column;
+    }
+    .package-card:hover { transform: translateY(-4px); box-shadow: 0 8px 40px rgba(0,0,0,0.08); }
+    .package-card.highlight {
+      background: linear-gradient(135deg, #1a1a2e 0%, #2d2d4e 100%);
+      color: #fff;
+    }
+    .package-card.highlight .package-desc { color: rgba(255,255,255,0.7); }
+    .package-card.highlight .package-includes li { color: rgba(255,255,255,0.8); }
+    .package-card.highlight .check-pkg { background: rgba(232,80,58,0.25); color: #e8503a; }
+    .package-card.highlight .package-price { color: #fff; }
+    .package-card.highlight .package-price-note { color: rgba(255,255,255,0.5); }
+    .package-emoji { font-size: 2rem; margin-bottom: 16px; }
+    .package-card h3 { font-size: 1.3rem; margin-bottom: 8px; }
+    .package-desc { font-size: 0.95rem; color: #666; line-height: 1.6; margin-bottom: 20px; }
+    .package-includes { list-style: none; padding: 0; margin: 0 0 24px; flex: 1; }
+    .package-includes li {
+      padding: 7px 0;
+      display: flex; gap: 10px; align-items: flex-start;
+      font-size: 0.9rem; color: #555; line-height: 1.5;
+    }
+    .check-pkg {
+      flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(74,124,111,0.1); color: #4a7c6f;
+      font-size: 0.65rem; margin-top: 1px;
+    }
+    .package-price {
+      font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 700;
+      color: #1a1a2e; margin-bottom: 2px;
+    }
+    .package-price-note { font-size: 0.85rem; color: #999; margin-bottom: 20px; }
+    .package-card .btn { width: 100%; justify-content: center; }
+
+    /* ── Retainer ── */
+    .retainer-section { padding: 80px 0; }
+    .retainer-box {
+      background: #fff; border-radius: 24px; padding: 48px;
+      border: 1px solid rgba(26,26,46,0.06);
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+    }
+    .retainer-box h3 { font-size: 1.6rem; margin-bottom: 12px; }
+    .retainer-box > div:first-child p { color: #555; font-size: 1rem; line-height: 1.7; margin-bottom: 24px; }
+    .retainer-perks { list-style: none; padding: 0; }
+    .retainer-perks li {
+      padding: 8px 0; display: flex; gap: 12px; align-items: center;
+      font-size: 0.95rem; color: #444;
+    }
+    .retainer-perks .perk-icon {
+      width: 32px; height: 32px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.9rem; background: rgba(74,124,111,0.08);
+    }
+    .retainer-pricing {
+      text-align: center; background: #faf8f5; border-radius: 20px; padding: 40px;
+    }
+    .retainer-pricing .tier-price { font-size: 3rem; margin-bottom: 4px; }
+    .retainer-pricing .tier-price-unit { margin-bottom: 8px; }
+    .retainer-savings {
+      display: inline-block; padding: 6px 16px; border-radius: 100px;
+      background: rgba(74,124,111,0.1); color: #4a7c6f;
+      font-size: 0.85rem; font-weight: 600; margin-bottom: 24px;
+    }
+
+    /* ── Fine Print ── */
+    .fine-print { padding: 60px 0 0; }
+    .fine-print-box {
+      background: #fff; border-radius: 16px; padding: 32px;
+      border: 1px solid rgba(26,26,46,0.06);
+    }
+    .fine-print-box h4 { font-size: 1.1rem; margin-bottom: 16px; }
+    .fine-print-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    }
+    .fine-print-item { font-size: 0.9rem; color: #666; line-height: 1.6; }
+    .fine-print-item strong { color: #1a1a2e; display: block; margin-bottom: 4px; font-size: 0.92rem; }
+
+    /* ── CTA ── */
+    .cta-section { padding: 100px 0; }
+    .cta-box {
+      background: linear-gradient(135deg, #1a1a2e 0%, #2d2d4e 100%);
+      border-radius: 28px; padding: 72px 48px; text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .cta-box::before {
+      content: ''; position: absolute; top: -50%; right: -20%; width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(232,80,58,0.15), transparent 70%);
+      border-radius: 50%;
+    }
+    .cta-box::after {
+      content: ''; position: absolute; bottom: -40%; left: -10%; width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(74,124,111,0.12), transparent 70%);
+      border-radius: 50%;
+    }
+    .cta-content { position: relative; z-index: 1; }
+    .cta-content h2 { color: #fff; font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 16px; }
+    .cta-content p { color: rgba(255,255,255,0.7); font-size: 1.1rem; margin-bottom: 36px; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .cta-content .btn { padding: 18px 40px; font-size: 1.05rem; }
+
+    /* ── Footer ── */
+    footer {
+      padding: 48px 0; border-top: 1px solid rgba(26,26,46,0.06);
+    }
+    .footer-inner {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+    }
+    .footer-logo {
+      font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.1rem;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .footer-logo span { color: #e8503a; }
+    .footer-links { display: flex; gap: 24px; list-style: none; }
+    .footer-links a { font-size: 0.9rem; color: #777; transition: color 0.2s; }
+    .footer-links a:hover { color: #e8503a; }
+    .footer-copy { font-size: 0.85rem; color: #999; width: 100%; text-align: center; margin-top: 24px; }
+
+    /* ── Mobile ── */
+    @media (max-width: 900px) {
+      .tiers-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
+      .packages-grid { grid-template-columns: 1fr; }
+      .retainer-box { grid-template-columns: 1fr; gap: 32px; }
+      .fine-print-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-links.active {
+        display: flex; flex-direction: column; position: absolute;
+        top: 72px; left: 0; right: 0; background: rgba(250,248,245,0.98);
+        backdrop-filter: blur(12px); padding: 24px;
+        border-bottom: 1px solid rgba(26,26,46,0.06);
+        gap: 16px;
+      }
+      .mobile-toggle { display: block; }
+      .cta-box { padding: 48px 24px; }
+      .retainer-box { padding: 32px 24px; }
+      .footer-inner { justify-content: center; text-align: center; }
+      .footer-links { justify-content: center; }
+    }
+
+    /* ── Animations ── */
+    .fade-up {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up.delay-1 { transition-delay: 0.1s; }
+    .fade-up.delay-2 { transition-delay: 0.2s; }
+    .fade-up.delay-3 { transition-delay: 0.3s; }
+  </style>
+</head>
+<body>
+
+  <!-- ── Nav ── -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">⚡ Skip<span>Busywork</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#use-cases">Use Cases</a></li>
+        <li><a href="/pricing" class="active-link">Pricing</a></li>
+        <li><a href="/#how-it-works">How It Works</a></li>
+        <li><a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="nav-cta">Book a Free Call</a></li>
+      </ul>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Page Header ── -->
+  <section class="page-header">
+    <div class="container fade-up">
+      <div class="section-label">Pricing</div>
+      <h1 class="section-title">Simple pricing,<br><span class="accent">real results</span></h1>
+      <p class="section-subtitle">No retainers required. No surprise invoices. Pick the option that fits — hourly for flexibility or a flat-fee package for predictability.</p>
+    </div>
+  </section>
+
+  <!-- ── Hourly Tiers ── -->
+  <section class="hourly-section">
+    <div class="container">
+      <div class="tiers-grid">
+
+        <!-- Basic -->
+        <div class="tier-card basic fade-up delay-1">
+          <div class="tier-icon basic">🟢</div>
+          <div class="tier-name">Basic</div>
+          <h3>Everyday AI Tasks</h3>
+          <div class="tier-price">$50</div>
+          <div class="tier-price-unit">per hour</div>
+          <div class="tier-divider"></div>
+          <ul class="tier-list">
+            <li><span class="check-icon">&#10003;</span> Data entry & spreadsheet cleanup</li>
+            <li><span class="check-icon">&#10003;</span> Email template setup & drafting</li>
+            <li><span class="check-icon">&#10003;</span> Document formatting & organization</li>
+            <li><span class="check-icon">&#10003;</span> Basic AI tool walkthroughs & training</li>
+            <li><span class="check-icon">&#10003;</span> File & folder organization</li>
+            <li><span class="check-icon">&#10003;</span> Simple research & summarization</li>
+          </ul>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn btn-outline">Get Started</a>
+        </div>
+
+        <!-- Mid-Range -->
+        <div class="tier-card mid featured fade-up delay-2">
+          <div class="tier-badge">Most Popular</div>
+          <div class="tier-icon mid">🔶</div>
+          <div class="tier-name">Professional</div>
+          <h3>Workflow & Automation</h3>
+          <div class="tier-price">$100</div>
+          <div class="tier-price-unit">per hour</div>
+          <div class="tier-divider"></div>
+          <ul class="tier-list">
+            <li><span class="check-icon">&#10003;</span> Dashboard & report creation</li>
+            <li><span class="check-icon">&#10003;</span> Workflow automation setup</li>
+            <li><span class="check-icon">&#10003;</span> CRM configuration & optimization</li>
+            <li><span class="check-icon">&#10003;</span> Competitive research & analysis</li>
+            <li><span class="check-icon">&#10003;</span> Content strategy & calendar planning</li>
+            <li><span class="check-icon">&#10003;</span> Moderate data analysis & visualization</li>
+          </ul>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn">Get Started</a>
+        </div>
+
+        <!-- Complex -->
+        <div class="tier-card complex fade-up delay-3">
+          <div class="tier-icon complex">🔷</div>
+          <div class="tier-name">Advanced</div>
+          <h3>Strategy & Custom Builds</h3>
+          <div class="tier-price">$200</div>
+          <div class="tier-price-unit">per hour</div>
+          <div class="tier-divider"></div>
+          <ul class="tier-list">
+            <li><span class="check-icon">&#10003;</span> Custom integrations & API work</li>
+            <li><span class="check-icon">&#10003;</span> Database design & architecture</li>
+            <li><span class="check-icon">&#10003;</span> Advanced analytics & modeling</li>
+            <li><span class="check-icon">&#10003;</span> AI strategy consulting</li>
+            <li><span class="check-icon">&#10003;</span> System architecture recommendations</li>
+            <li><span class="check-icon">&#10003;</span> Multi-tool automation pipelines</li>
+          </ul>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn" style="background:#1a1a2e;">Get Started</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Fixed-Fee Packages ── -->
+  <section class="packages-section" id="packages">
+    <div class="container">
+      <div class="packages-header fade-up">
+        <div class="section-label">Fixed-Fee Packages</div>
+        <h2 class="section-title">Know the price <span class="accent">before you start</span></h2>
+        <p class="section-subtitle">For the folks who'd rather know exactly what they're paying upfront. Scoped, quoted, and delivered — no hourly clock ticking in the background.</p>
+      </div>
+      <div class="packages-grid">
+
+        <!-- AI Readiness Assessment -->
+        <div class="package-card fade-up delay-1">
+          <div class="package-emoji">🔍</div>
+          <h3>AI Readiness Assessment</h3>
+          <p class="package-desc">A deep dive into your current workflows to find where AI saves you real time and money. You get a written report with prioritized recommendations.</p>
+          <ul class="package-includes">
+            <li><span class="check-pkg">&#10003;</span> 60-minute discovery call</li>
+            <li><span class="check-pkg">&#10003;</span> Workflow & pain-point audit</li>
+            <li><span class="check-pkg">&#10003;</span> Written report with prioritized AI opportunities</li>
+            <li><span class="check-pkg">&#10003;</span> Tool recommendations tailored to your budget</li>
+          </ul>
+          <div class="package-price">$249</div>
+          <div class="package-price-note">One-time flat fee</div>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn btn-sage">Book Assessment</a>
+        </div>
+
+        <!-- Starter Pack -->
+        <div class="package-card highlight fade-up delay-2">
+          <div class="package-emoji">🚀</div>
+          <h3>Small Business Starter Pack</h3>
+          <p class="package-desc">We pick the 3–5 highest-impact AI workflows for your business, set them up end-to-end, and make sure you know how to run them.</p>
+          <ul class="package-includes">
+            <li><span class="check-pkg">&#10003;</span> Everything in the AI Readiness Assessment</li>
+            <li><span class="check-pkg">&#10003;</span> 3–5 AI workflows set up and configured</li>
+            <li><span class="check-pkg">&#10003;</span> Hands-on training session</li>
+            <li><span class="check-pkg">&#10003;</span> 30-day email support for questions</li>
+          </ul>
+          <div class="package-price">$499</div>
+          <div class="package-price-note">One-time flat fee</div>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn">Book Starter Pack</a>
+        </div>
+
+        <!-- Dashboard Build -->
+        <div class="package-card fade-up delay-1">
+          <div class="package-emoji">📊</div>
+          <h3>Dashboard Build</h3>
+          <p class="package-desc">A custom, interactive dashboard that turns your messy data into clear visuals you can actually act on. Built in the tool of your choice.</p>
+          <ul class="package-includes">
+            <li><span class="check-pkg">&#10003;</span> Data source audit & connection setup</li>
+            <li><span class="check-pkg">&#10003;</span> Custom dashboard with key metrics</li>
+            <li><span class="check-pkg">&#10003;</span> Up to 5 views / report pages</li>
+            <li><span class="check-pkg">&#10003;</span> Walkthrough session + documentation</li>
+          </ul>
+          <div class="package-price">$749 – $1,500</div>
+          <div class="package-price-note">Based on complexity</div>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn btn-sage">Book Dashboard Build</a>
+        </div>
+
+        <!-- Website Setup -->
+        <div class="package-card fade-up delay-2">
+          <div class="package-emoji">🌐</div>
+          <h3>Website Setup & Refresh</h3>
+          <p class="package-desc">A fast, mobile-first website or a refresh of your existing one — with SEO basics, contact forms, and scheduling baked in.</p>
+          <ul class="package-includes">
+            <li><span class="check-pkg">&#10003;</span> Responsive one-page or multi-page site</li>
+            <li><span class="check-pkg">&#10003;</span> SEO meta tags & performance optimization</li>
+            <li><span class="check-pkg">&#10003;</span> Contact form & scheduling integration</li>
+            <li><span class="check-pkg">&#10003;</span> Deployment to your hosting provider</li>
+          </ul>
+          <div class="package-price">$499 – $999</div>
+          <div class="package-price-note">Based on scope</div>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn btn-sage">Book Website Build</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Monthly Retainer ── -->
+  <section class="retainer-section">
+    <div class="container">
+      <div class="retainer-box fade-up">
+        <div>
+          <div class="section-label">Ongoing Support</div>
+          <h3>Monthly Retainer</h3>
+          <p>For clients who want a reliable AI partner on speed dial. Get priority access to a bank of hours each month at a blended, discounted rate — no per-task quoting.</p>
+          <ul class="retainer-perks">
+            <li><span class="perk-icon">⚡</span> 5 hours of blended support per month</li>
+            <li><span class="perk-icon">📱</span> Priority response within 24 hours</li>
+            <li><span class="perk-icon">🔄</span> Rollover up to 2 unused hours</li>
+            <li><span class="perk-icon">📋</span> Monthly progress summary</li>
+          </ul>
+        </div>
+        <div class="retainer-pricing">
+          <div class="tier-price">$400</div>
+          <div class="tier-price-unit">per month</div>
+          <div class="retainer-savings">Save $80/mo vs. hourly</div>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn" style="width:100%;justify-content:center;">Start Retainer</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Fine Print ── -->
+  <section class="fine-print">
+    <div class="container">
+      <div class="fine-print-box fade-up">
+        <h4>The details</h4>
+        <div class="fine-print-grid">
+          <div class="fine-print-item">
+            <strong>Billing increments</strong>
+            Hourly work is billed in 30-minute increments with a 1-hour minimum per engagement.
+          </div>
+          <div class="fine-print-item">
+            <strong>Discovery call</strong>
+            Your first call is always free. We'll figure out what you need and recommend the right option — no pressure.
+          </div>
+          <div class="fine-print-item">
+            <strong>Scope changes</strong>
+            If a project grows beyond the original scope, we'll let you know before any extra work begins. No surprise charges.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box fade-up">
+        <div class="cta-content">
+          <h2>Not sure which option fits?</h2>
+          <p>Book a free 15-minute call. We'll talk through what you need and point you in the right direction — no strings attached.</p>
+          <a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener" class="btn">Book a Free Discovery Call →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">⚡ Skip<span>Busywork</span></div>
+        <ul class="footer-links">
+          <li><a href="/#services">Services</a></li>
+          <li><a href="/#use-cases">Use Cases</a></li>
+          <li><a href="/pricing">Pricing</a></li>
+          <li><a href="/#how-it-works">How It Works</a></li>
+          <li><a href="https://calendly.com/josephmontejo/new-meeting" target="_blank" rel="noopener">Book a Call</a></li>
+          <li><a href="mailto:hello@skipbusywork.com">Contact</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2026 Skip Busywork. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Mobile Nav ──
+    const toggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+
+    // ── Scroll Shadow ──
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // ── Fade-Up on Scroll ──
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
